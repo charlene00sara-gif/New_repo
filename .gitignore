@@ -1,0 +1,12 @@
+# Virtual environment (do not commit)
+venu/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+
+# OS
+.DS_Store
